@@ -1,0 +1,2 @@
+poam_id,control_id,finding_id,source_evidence,weakness,impact,priority,owner,resources_needed,identified_date,target_date,milestone,next_review_date,status,disposition,closure_evidence,closure_reviewer,closed_date
+POAM-001,AC-2,F-AC2-001,outputs/ac2-findings.csv#user-005,Enabled human account lacks recorded approval,Potential access without documented authorization,High,Identity Operations Lead,One account owner review,2026-03-01,2026-03-08,By 2026-03-04 verify approval or simulate disabling the account,2026-03-04,Open,Synthetic example pending verification,,,

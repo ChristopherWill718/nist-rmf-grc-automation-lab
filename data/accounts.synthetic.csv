@@ -1,0 +1,9 @@
+account_id,account_type,enabled,last_sign_in,approved
+user-001,human,true,2026-02-28,true
+user-002,human,true,2026-01-15,true
+user-003,human,true,,true
+user-004,human,false,2025-12-01,true
+user-005,human,true,2026-02-20,false
+user-006,human,true,2026-01-30,true
+user-007,human,true,2026-01-31,true
+svc-001,service,true,,true
